@@ -4,9 +4,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "dev": "node init && nodemon index.js",
-    "start": "node init && node index.js",
-    "build": "node init && echo Build completed"
+    "dev": "nodemon index.js",
+    "start": "node index.js",
+    "build": "echo Build completed"
   },
   "keywords": [],
   "author": "",
